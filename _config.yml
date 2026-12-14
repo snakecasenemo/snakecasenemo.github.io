@@ -1,5 +1,5 @@
 title: 'snake_case_nemo'
-description: "A jekyll theme inspired by linux consoles for hackers, developers and script kiddies."
+description: "cyber cyber, yah, yah"
 baseurl: "/"
 url: "https://snakecasenemo.dev"
 
@@ -11,7 +11,7 @@ header_pages:
 
 style: dark
 
-footer: 'follow us on <a href="https://twitter.com/">twitter</a>'
+footer: '<a href="https://x.com/snake_case_nemo?ref_src=twsrc%5Etfw" class="twitter-follow-button" data-show-count="false">Follow @snake_case_nemo</a><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script><a href="https://github.com/snakecasenemo"><img src="https://www.readmecodegen.com/api/social-icon?name=github&link=https%3A%2F%2Fgithub.com%2Fsnakecasenemo&color=%23ffffff" alt="github" /></a>'
 
 # Build settings
 markdown: kramdown
