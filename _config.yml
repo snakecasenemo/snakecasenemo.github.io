@@ -11,7 +11,7 @@ header_pages:
 
 style: dark
 
-footer: '<a href="https://x.com/snake_case_nemo?ref_src=twsrc%5Etfw" class="twitter-follow-button" data-show-count="false">Follow @snake_case_nemo</a><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script><a href="https://github.com/snakecasenemo"><img style="width: 16px;height:16px;" src="https://www.readmecodegen.com/api/social-icon?name=github&link=https%3A%2F%2Fgithub.com%2Fsnakecasenemo&color=%23ffffff" alt="github" /></a>'
+footer: '<a target="_blank" style="vertical-align: middle;" href="https://x.com/snake_case_nemo?ref_src=twsrc%5Etfw" class="twitter-follow-button" data-show-count="false">Follow @snake_case_nemo</a><script async src="https://platform.x.com/widgets.js" charset="utf-8"></script><a target="_blank" href="https://github.com/snakecasenemo"><img style="width: 16px;height:16px; vertical-align: middle" src="https://www.readmecodegen.com/api/social-icon?name=github&link=https%3A%2F%2Fgithub.com%2Fsnakecasenemo&color=%23ffffff" alt="github" /></a>'
 
 # Build settings
 markdown: kramdown
