@@ -13,6 +13,6 @@ style: dark
 footer: '<a href="https://x.com/snake_case_nemo" target="_blank">@snake_case_nemo</a><a> </a><a href="https://github.com/snakecasenemo" target="_blank" style="margin-left: 13px">github</a>'
 
 # Build settings
-markdown: kramdown
+# markdown: kramdown
 # remote_theme: b2a3e8/jekyll-theme-console
-remote_theme: piharpi/jekyll-klise
+remote_theme: pages-themes/hacker@v0.2.0
