@@ -14,4 +14,5 @@ footer: '<a href="https://x.com/snake_case_nemo" target="_blank">@snake_case_nem
 
 # Build settings
 markdown: kramdown
-remote_theme: b2a3e8/jekyll-theme-console
+# remote_theme: b2a3e8/jekyll-theme-console
+remote_theme: piharpi/jekyll-klise
